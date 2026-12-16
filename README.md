@@ -32,3 +32,5 @@ Fluxo: `Screen (Compose)` → `ContatosViewModel` (StateFlow de `ContatosUiState
 
 ## Tecnologias
 Kotlin · Jetpack Compose · Navigation Compose · ViewModel/StateFlow · Room · Retrofit + Gson · Coroutines
+
+Projeto da disciplina de Programação para Dispositivos Móveis - IFAL Arapiraca
